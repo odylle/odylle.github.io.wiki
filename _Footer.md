@@ -1,0 +1,1 @@
+[cmdr.odylle.org](https://cmdr.odylle.org) · [Report an issue](https://github.com/odylle/odylle.github.io/issues/new/choose) · Elite Dangerous is © Frontier Developments plc; this is an unofficial fan project.
